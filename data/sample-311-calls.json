@@ -1,0 +1,2546 @@
+[
+  {
+    "id": "SR-100006",
+    "received_at": "2026-01-04T22:37:00.000Z",
+    "ward": "River",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "This is unacceptable. New LED streetlight on Preston St is way too bright, shines straight into bedroom window."
+  },
+  {
+    "id": "SR-100003",
+    "received_at": "2026-01-06T12:14:00.000Z",
+    "ward": "Orleans East-Cumberland",
+    "channel": "web",
+    "reported_category": "",
+    "text": "Please help, Multiple potholes on the Orleans East-Cumberland stretch of Heron Rd. The whole road needs repaving honestly."
+  },
+  {
+    "id": "SR-100001",
+    "received_at": "2026-01-06T18:45:00.000Z",
+    "ward": "Somerset",
+    "channel": "web",
+    "reported_category": "",
+    "text": "Garbage was not picked up today on Greenbank Rd in Somerset. Bins were out by 6am as usual. This is the second week in a row."
+  },
+  {
+    "id": "SR-100014",
+    "received_at": "2026-01-07T00:21:00.000Z",
+    "ward": "Somerset",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Quick note — Bus shelter on Heron Rd is full of garbage, hasn't been cleaned in weeks."
+  },
+  {
+    "id": "SR-100009",
+    "received_at": "2026-01-07T01:17:00.000Z",
+    "ward": "Capital",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "This is unacceptable. People parking on the lawn at the corner of Iris St. Damaging the boulevard."
+  },
+  {
+    "id": "SR-100004",
+    "received_at": "2026-01-07T21:22:00.000Z",
+    "ward": "Somerset",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Massive pothole on Hunt Club Rd just east of the intersection. Hit it this morning and dented my rim. Please fix urgently."
+  },
+  {
+    "id": "SR-100008",
+    "received_at": "2026-01-08T12:03:00.000Z",
+    "ward": "Capital",
+    "channel": "email",
+    "reported_category": "",
+    "text": "Outdoor patio at the bar on Merivale Rd has live music until 2am — way past noise limits."
+  },
+  {
+    "id": "SR-100002",
+    "received_at": "2026-01-09T18:54:00.000Z",
+    "ward": "Barrhaven East",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Contamination tag on my blue bin but I don't know what was wrong. Can someone explain the rules?"
+  },
+  {
+    "id": "SR-100015",
+    "received_at": "2026-01-09T19:39:00.000Z",
+    "ward": "Somerset",
+    "channel": "web",
+    "reported_category": "",
+    "text": "This is unacceptable. Where can I view minutes from the latest council meeting?"
+  },
+  {
+    "id": "SR-100012",
+    "received_at": "2026-01-09T23:42:00.000Z",
+    "ward": "Stittsville",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Water main break on Wellington St W — water gushing into the street, please respond."
+  },
+  {
+    "id": "SR-100011",
+    "received_at": "2026-01-10T12:32:00.000Z",
+    "ward": "Rideau-Vanier",
+    "channel": "email",
+    "reported_category": "",
+    "text": "Honestly, just venting at this point — Huge tree branch fell across the path in the park near Baseline Rd in Rideau-Vanier."
+  },
+  {
+    "id": "SR-100010",
+    "received_at": "2026-01-10T15:55:00.000Z",
+    "ward": "Knoxdale-Merivale",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Coyote sighting near the Knoxdale-Merivale community pathway. Should be flagged for safety."
+  },
+  {
+    "id": "SR-100013",
+    "received_at": "2026-01-10T20:00:00.000Z",
+    "ward": "Capital",
+    "channel": "web",
+    "reported_category": "",
+    "text": "Underpass on Walkley Rd in Capital has fresh graffiti every week."
+  },
+  {
+    "id": "SR-100007",
+    "received_at": "2026-01-10T20:56:00.000Z",
+    "ward": "Kanata North",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "This is unacceptable. Dog barking non-stop in backyard on St-Laurent Blvd for 3+ hours every day. Owner does nothing."
+  },
+  {
+    "id": "SR-100005",
+    "received_at": "2026-01-11T01:34:00.000Z",
+    "ward": "Stittsville",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "City plow took out my mailbox on Bank St. Need someone to assess damage."
+  },
+  {
+    "id": "SR-100022",
+    "received_at": "2026-01-11T13:19:00.000Z",
+    "ward": "Kitchissippi",
+    "channel": "email",
+    "reported_category": "",
+    "text": "Dog barking non-stop in backyard on Bronson Ave for 3+ hours every day. Owner does nothing."
+  },
+  {
+    "id": "SR-100016",
+    "received_at": "2026-01-11T18:41:00.000Z",
+    "ward": "Capital",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "I am extremely frustrated. Need bulky-item pickup arranged for an old couch — when can someone come to Cyrville Rd in Capital?"
+  },
+  {
+    "id": "SR-100025",
+    "received_at": "2026-01-11T20:59:00.000Z",
+    "ward": "Gloucester-Southgate",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "Aggressive dog on Innes Rd lunging at the fence whenever anyone walks by."
+  },
+  {
+    "id": "SR-100026",
+    "received_at": "2026-01-11T21:22:00.000Z",
+    "ward": "River",
+    "channel": "email",
+    "reported_category": "",
+    "text": "This is unacceptable. Huge tree branch fell across the path in the park near Russell Rd in River."
+  },
+  {
+    "id": "SR-100020",
+    "received_at": "2026-01-12T00:26:00.000Z",
+    "ward": "Somerset",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "When is the residential plow coming to Somerset? It's been 36 hours since the storm ended."
+  },
+  {
+    "id": "SR-100027",
+    "received_at": "2026-01-12T01:21:00.000Z",
+    "ward": "Knoxdale-Merivale",
+    "channel": "web",
+    "reported_category": "",
+    "text": "Please help, Fire hydrant leaking on Merivale Rd — small but constant flow."
+  },
+  {
+    "id": "SR-100023",
+    "received_at": "2026-01-12T12:58:00.000Z",
+    "ward": "Orleans East-Cumberland",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "This is unacceptable. Loud party next door on Baseline Rd in Orleans East-Cumberland. Bass thumping, can't sleep, it's past 1am."
+  },
+  {
+    "id": "SR-100021",
+    "received_at": "2026-01-13T13:48:00.000Z",
+    "ward": "Kitchissippi",
+    "channel": "email",
+    "reported_category": "",
+    "text": "Pedestrian crossing signal at Heron Rd is stuck on red — never changes for walkers."
+  },
+  {
+    "id": "SR-100018",
+    "received_at": "2026-01-13T15:35:00.000Z",
+    "ward": "River",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "Dangerous pothole right at a crosswalk on Russell Rd. Cyclist nearly went over the bars yesterday."
+  },
+  {
+    "id": "SR-100024",
+    "received_at": "2026-01-13T18:27:00.000Z",
+    "ward": "Kanata North",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Snow route violation — vehicle parked on Heron Rd in Kanata North, plow can't get through."
+  },
+  {
+    "id": "SR-100030",
+    "received_at": "2026-01-14T21:35:00.000Z",
+    "ward": "River",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Where can I view minutes from the latest council meeting?"
+  },
+  {
+    "id": "SR-100029",
+    "received_at": "2026-01-15T20:23:00.000Z",
+    "ward": "Somerset",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Bus shelter on Cyrville Rd is full of garbage, hasn't been cleaned in weeks."
+  },
+  {
+    "id": "SR-100019",
+    "received_at": "2026-01-16T14:32:00.000Z",
+    "ward": "River",
+    "channel": "web",
+    "reported_category": "",
+    "text": "This is unacceptable. Multiple potholes on the River stretch of Iris St. The whole road needs repaving honestly."
+  },
+  {
+    "id": "SR-100017",
+    "received_at": "2026-01-16T21:25:00.000Z",
+    "ward": "Bay",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "This is unacceptable. My green bin has been sitting at the curb since Tuesday. Crew skipped our whole block on Smyth Rd."
+  },
+  {
+    "id": "SR-100028",
+    "received_at": "2026-01-16T22:20:00.000Z",
+    "ward": "Stittsville",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Please help, Vandalism on the city sign at Stittsville — spray painted over."
+  },
+  {
+    "id": "SR-100039",
+    "received_at": "2026-01-18T20:36:00.000Z",
+    "ward": "River",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "Please help, People parking on the lawn at the corner of Smyth Rd. Damaging the boulevard."
+  },
+  {
+    "id": "SR-100044",
+    "received_at": "2026-01-20T14:57:00.000Z",
+    "ward": "Knoxdale-Merivale",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Honestly, just venting at this point — Bus stop sign at Preston St and the side road has been knocked over since last week."
+  },
+  {
+    "id": "SR-100038",
+    "received_at": "2026-01-20T16:30:00.000Z",
+    "ward": "Stittsville",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "Quick note — Construction crew on Heron Rd started jackhammering at 6:30am. By-law says 7am earliest."
+  },
+  {
+    "id": "SR-100040",
+    "received_at": "2026-01-21T13:11:00.000Z",
+    "ward": "Stittsville",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Coyote sighting near the Stittsville community pathway. Should be flagged for safety."
+  },
+  {
+    "id": "SR-100035",
+    "received_at": "2026-01-21T13:20:00.000Z",
+    "ward": "Orleans East-Cumberland",
+    "channel": "email",
+    "reported_category": "",
+    "text": "Quick note — No salt put down on St-Laurent Blvd hill — completely sheet of ice this morning."
+  },
+  {
+    "id": "SR-100042",
+    "received_at": "2026-01-21T14:19:00.000Z",
+    "ward": "Somerset",
+    "channel": "web",
+    "reported_category": "",
+    "text": "Water pressure has been very low for two days on Walkley Rd in Somerset."
+  },
+  {
+    "id": "SR-100043",
+    "received_at": "2026-01-21T20:07:00.000Z",
+    "ward": "Knoxdale-Merivale",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Honestly, just venting at this point — Vandalism on the city sign at Knoxdale-Merivale — spray painted over."
+  },
+  {
+    "id": "SR-100032",
+    "received_at": "2026-01-23T01:44:00.000Z",
+    "ward": "Capital",
+    "channel": "email",
+    "reported_category": "",
+    "text": "Quick note — Garbage was not picked up today on Heron Rd in Capital. Bins were out by 6am as usual. This is the second week in a row."
+  },
+  {
+    "id": "SR-100045",
+    "received_at": "2026-01-23T13:53:00.000Z",
+    "ward": "River",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Honestly, just venting at this point — Just trying to find out what time the city hall is open this week."
+  },
+  {
+    "id": "SR-100036",
+    "received_at": "2026-01-23T17:25:00.000Z",
+    "ward": "Kanata North",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Honestly, just venting at this point — Three streetlights in a row out on Preston St in Kanata North."
+  },
+  {
+    "id": "SR-100033",
+    "received_at": "2026-01-23T23:01:00.000Z",
+    "ward": "Stittsville",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Massive pothole on Preston St just east of the intersection. Hit it this morning and dented my rim. Please fix urgently."
+  },
+  {
+    "id": "SR-100041",
+    "received_at": "2026-01-23T23:49:00.000Z",
+    "ward": "Somerset",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "Playground swings broken at the park on Greenbank Rd. Chains snapped, dangerous for kids."
+  },
+  {
+    "id": "SR-100034",
+    "received_at": "2026-01-24T13:57:00.000Z",
+    "ward": "Stittsville",
+    "channel": "web",
+    "reported_category": "",
+    "text": "Dangerous pothole right at a crosswalk on Innes Rd. Cyclist nearly went over the bars yesterday."
+  },
+  {
+    "id": "SR-100037",
+    "received_at": "2026-01-24T18:27:00.000Z",
+    "ward": "Kitchissippi",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "I am extremely frustrated. Loud party next door on Cyrville Rd in Kitchissippi. Bass thumping, can't sleep, it's past 1am."
+  },
+  {
+    "id": "SR-100031",
+    "received_at": "2026-01-24T22:37:00.000Z",
+    "ward": "Stittsville",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Honestly, just venting at this point — My green bin has been sitting at the curb since Tuesday. Crew skipped our whole block on Cyrville Rd."
+  },
+  {
+    "id": "SR-100059",
+    "received_at": "2026-01-25T14:47:00.000Z",
+    "ward": "River",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "Bus stop on Carling Ave has no shelter and no schedule posted."
+  },
+  {
+    "id": "SR-100053",
+    "received_at": "2026-01-25T18:54:00.000Z",
+    "ward": "Knoxdale-Merivale",
+    "channel": "web",
+    "reported_category": "",
+    "text": "Quick note — Leaf blower at 6am on Cyrville Rd. Every single morning this week."
+  },
+  {
+    "id": "SR-100047",
+    "received_at": "2026-01-25T20:10:00.000Z",
+    "ward": "Knoxdale-Merivale",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "This is unacceptable. Need bulky-item pickup arranged for an old couch — when can someone come to Somerset St W in Knoxdale-Merivale?"
+  },
+  {
+    "id": "SR-100050",
+    "received_at": "2026-01-26T00:40:00.000Z",
+    "ward": "Stittsville",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "City plow took out my mailbox on Smyth Rd. Need someone to assess damage."
+  },
+  {
+    "id": "SR-100056",
+    "received_at": "2026-01-26T14:26:00.000Z",
+    "ward": "Orleans East-Cumberland",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Playground swings broken at the park on Hunt Club Rd. Chains snapped, dangerous for kids."
+  },
+  {
+    "id": "SR-100049",
+    "received_at": "2026-01-27T16:57:00.000Z",
+    "ward": "Kitchissippi",
+    "channel": "web",
+    "reported_category": "",
+    "text": "There's a sinkhole forming on Preston St in Kitchissippi. Getting bigger every day, going to swallow a car soon."
+  },
+  {
+    "id": "SR-100051",
+    "received_at": "2026-01-27T23:34:00.000Z",
+    "ward": "Capital",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "New LED streetlight on Innes Rd is way too bright, shines straight into bedroom window."
+  },
+  {
+    "id": "SR-100055",
+    "received_at": "2026-01-28T16:47:00.000Z",
+    "ward": "Barrhaven East",
+    "channel": "email",
+    "reported_category": "",
+    "text": "Honestly, just venting at this point — Aggressive dog on Booth St lunging at the fence whenever anyone walks by."
+  },
+  {
+    "id": "SR-100058",
+    "received_at": "2026-01-29T19:28:00.000Z",
+    "ward": "Kanata North",
+    "channel": "email",
+    "reported_category": "",
+    "text": "Please help, Underpass on Carling Ave in Kanata North has fresh graffiti every week."
+  },
+  {
+    "id": "SR-100048",
+    "received_at": "2026-01-30T15:42:00.000Z",
+    "ward": "Kitchissippi",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Honestly, just venting at this point — There's a sinkhole forming on Somerset St W in Kitchissippi. Getting bigger every day, going to swallow a car soon."
+  },
+  {
+    "id": "SR-100054",
+    "received_at": "2026-01-30T17:49:00.000Z",
+    "ward": "Orleans East-Cumberland",
+    "channel": "web",
+    "reported_category": "",
+    "text": "Quick note — Abandoned vehicle on Riverside Dr — flat tires, expired plates, hasn't moved in a month."
+  },
+  {
+    "id": "SR-100046",
+    "received_at": "2026-01-31T00:38:00.000Z",
+    "ward": "Barrhaven East",
+    "channel": "web",
+    "reported_category": "",
+    "text": "This is unacceptable. My green bin has been sitting at the curb since Tuesday. Crew skipped our whole block on Carling Ave."
+  },
+  {
+    "id": "SR-100060",
+    "received_at": "2026-01-31T15:45:00.000Z",
+    "ward": "Barrhaven East",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "I am extremely frustrated. Need information about the building permit process for a backyard shed in Barrhaven East."
+  },
+  {
+    "id": "SR-100057",
+    "received_at": "2026-01-31T16:13:00.000Z",
+    "ward": "Gloucester-Southgate",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Quick note — Fire hydrant leaking on Bank St — small but constant flow."
+  },
+  {
+    "id": "SR-100052",
+    "received_at": "2026-01-31T18:29:00.000Z",
+    "ward": "Somerset",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Leaf blower at 6am on Bank St. Every single morning this week."
+  },
+  {
+    "id": "SR-100065",
+    "received_at": "2026-02-02T01:39:00.000Z",
+    "ward": "River",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "When is the residential plow coming to River? It's been 36 hours since the storm ended."
+  },
+  {
+    "id": "SR-100063",
+    "received_at": "2026-02-02T15:11:00.000Z",
+    "ward": "Somerset",
+    "channel": "email",
+    "reported_category": "",
+    "text": "There's a sinkhole forming on Riverside Dr in Somerset. Getting bigger every day, going to swallow a car soon."
+  },
+  {
+    "id": "SR-100066",
+    "received_at": "2026-02-02T19:24:00.000Z",
+    "ward": "Kanata North",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Honestly, just venting at this point — Streetlight at Merivale Rd and the corner has been out for over a week. Very dark, feels unsafe."
+  },
+  {
+    "id": "SR-100074",
+    "received_at": "2026-02-02T19:27:00.000Z",
+    "ward": "Stittsville",
+    "channel": "email",
+    "reported_category": "",
+    "text": "Bus stop sign at Hunt Club Rd and the side road has been knocked over since last week."
+  },
+  {
+    "id": "SR-100071",
+    "received_at": "2026-02-03T16:23:00.000Z",
+    "ward": "Gloucester-Southgate",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Please help, Park bench at the lookout in Gloucester-Southgate has been smashed for weeks."
+  },
+  {
+    "id": "SR-100067",
+    "received_at": "2026-02-03T17:09:00.000Z",
+    "ward": "Stittsville",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "This is unacceptable. Outdoor patio at the bar on Riverside Dr has live music until 2am — way past noise limits."
+  },
+  {
+    "id": "SR-100064",
+    "received_at": "2026-02-03T23:45:00.000Z",
+    "ward": "Gloucester-Southgate",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Please help, Massive pothole on Smyth Rd just east of the intersection. Hit it this morning and dented my rim. Please fix urgently."
+  },
+  {
+    "id": "SR-100072",
+    "received_at": "2026-02-04T14:20:00.000Z",
+    "ward": "Capital",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "Quick note — Storm drain blocked on St-Laurent Blvd, road floods every rain."
+  },
+  {
+    "id": "SR-100068",
+    "received_at": "2026-02-04T18:48:00.000Z",
+    "ward": "Kitchissippi",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "I am extremely frustrated. Loud party next door on St-Laurent Blvd in Kitchissippi. Bass thumping, can't sleep, it's past 1am."
+  },
+  {
+    "id": "SR-100075",
+    "received_at": "2026-02-05T20:15:00.000Z",
+    "ward": "Gloucester-Southgate",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "I am extremely frustrated. How do I sign up for emergency alerts for the city?"
+  },
+  {
+    "id": "SR-100061",
+    "received_at": "2026-02-05T20:55:00.000Z",
+    "ward": "Bay",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Recycling truck dropped paper all over the road on Iris St and didn't come back to clean it."
+  },
+  {
+    "id": "SR-100073",
+    "received_at": "2026-02-06T20:34:00.000Z",
+    "ward": "River",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Please help, Public washroom at the park near Carling Ave has graffiti inside and out."
+  },
+  {
+    "id": "SR-100069",
+    "received_at": "2026-02-06T23:36:00.000Z",
+    "ward": "Stittsville",
+    "channel": "email",
+    "reported_category": "",
+    "text": "Honestly, just venting at this point — People parking on the lawn at the corner of Russell Rd. Damaging the boulevard."
+  },
+  {
+    "id": "SR-100070",
+    "received_at": "2026-02-07T01:56:00.000Z",
+    "ward": "Orleans East-Cumberland",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "I am extremely frustrated. Aggressive dog on Bronson Ave lunging at the fence whenever anyone walks by."
+  },
+  {
+    "id": "SR-100062",
+    "received_at": "2026-02-07T14:08:00.000Z",
+    "ward": "Bay",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "I am extremely frustrated. My green bin has been sitting at the curb since Tuesday. Crew skipped our whole block on Hunt Club Rd."
+  },
+  {
+    "id": "SR-100094",
+    "received_at": "2026-02-08T21:13:00.000Z",
+    "ward": "River",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Honestly, just venting at this point — Splash pad at the River park isn't working. Water just trickles."
+  },
+  {
+    "id": "SR-100082",
+    "received_at": "2026-02-08T21:48:00.000Z",
+    "ward": "Knoxdale-Merivale",
+    "channel": "web",
+    "reported_category": "",
+    "text": "Please help, City plow took out my mailbox on Baseline Rd. Need someone to assess damage."
+  },
+  {
+    "id": "SR-100091",
+    "received_at": "2026-02-09T01:25:00.000Z",
+    "ward": "Bay",
+    "channel": "web",
+    "reported_category": "",
+    "text": "Construction crew on St-Laurent Blvd started jackhammering at 6:30am. By-law says 7am earliest."
+  },
+  {
+    "id": "SR-100086",
+    "received_at": "2026-02-09T01:31:00.000Z",
+    "ward": "Somerset",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Quick note — City plow took out my mailbox on Greenbank Rd. Need someone to assess damage."
+  },
+  {
+    "id": "SR-100081",
+    "received_at": "2026-02-09T13:31:00.000Z",
+    "ward": "Stittsville",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "City plow took out my mailbox on Russell Rd. Need someone to assess damage."
+  },
+  {
+    "id": "SR-100098",
+    "received_at": "2026-02-09T14:33:00.000Z",
+    "ward": "Orleans East-Cumberland",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Quick note — Where can I view minutes from the latest council meeting?"
+  },
+  {
+    "id": "SR-100097",
+    "received_at": "2026-02-09T18:58:00.000Z",
+    "ward": "Rideau-Vanier",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Accessibility ramp at the bus stop on Bronson Ave is broken — wheelchair users stuck."
+  },
+  {
+    "id": "SR-100079",
+    "received_at": "2026-02-09T21:37:00.000Z",
+    "ward": "Capital",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Multiple potholes on the Capital stretch of Heron Rd. The whole road needs repaving honestly."
+  },
+  {
+    "id": "SR-100092",
+    "received_at": "2026-02-10T00:31:00.000Z",
+    "ward": "Knoxdale-Merivale",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "Car has been parked on Bronson Ave for 4+ days, blocking my driveway access."
+  },
+  {
+    "id": "SR-100083",
+    "received_at": "2026-02-10T00:58:00.000Z",
+    "ward": "Rideau-Vanier",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "Plow buried my driveway again with a huge windrow. Riverside Dr. This is unacceptable."
+  },
+  {
+    "id": "SR-100087",
+    "received_at": "2026-02-10T21:22:00.000Z",
+    "ward": "Rideau-Vanier",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "This is unacceptable. No salt put down on Bronson Ave hill — completely sheet of ice this morning."
+  },
+  {
+    "id": "SR-100077",
+    "received_at": "2026-02-10T21:54:00.000Z",
+    "ward": "Somerset",
+    "channel": "email",
+    "reported_category": "",
+    "text": "Contamination tag on my blue bin but I don't know what was wrong. Can someone explain the rules?"
+  },
+  {
+    "id": "SR-100093",
+    "received_at": "2026-02-11T00:14:00.000Z",
+    "ward": "Stittsville",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Dead raccoon on Iris St for days, smell is awful. Needs pickup."
+  },
+  {
+    "id": "SR-100088",
+    "received_at": "2026-02-11T16:04:00.000Z",
+    "ward": "River",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Plow buried my driveway again with a huge windrow. Hunt Club Rd. This is unacceptable."
+  },
+  {
+    "id": "SR-100076",
+    "received_at": "2026-02-11T17:53:00.000Z",
+    "ward": "Rideau-Vanier",
+    "channel": "web",
+    "reported_category": "",
+    "text": "My green bin has been sitting at the curb since Tuesday. Crew skipped our whole block on Baseline Rd."
+  },
+  {
+    "id": "SR-100078",
+    "received_at": "2026-02-11T19:46:00.000Z",
+    "ward": "Stittsville",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Multiple potholes on the Stittsville stretch of Innes Rd. The whole road needs repaving honestly."
+  },
+  {
+    "id": "SR-100084",
+    "received_at": "2026-02-12T20:32:00.000Z",
+    "ward": "Rideau-Vanier",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "No salt put down on Hunt Club Rd hill — completely sheet of ice this morning."
+  },
+  {
+    "id": "SR-100096",
+    "received_at": "2026-02-12T21:46:00.000Z",
+    "ward": "Kitchissippi",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Vandalism on the city sign at Kitchissippi — spray painted over."
+  },
+  {
+    "id": "SR-100080",
+    "received_at": "2026-02-12T23:03:00.000Z",
+    "ward": "Barrhaven East",
+    "channel": "email",
+    "reported_category": "",
+    "text": "No salt put down on Booth St hill — completely sheet of ice this morning."
+  },
+  {
+    "id": "SR-100090",
+    "received_at": "2026-02-13T12:56:00.000Z",
+    "ward": "Knoxdale-Merivale",
+    "channel": "web",
+    "reported_category": "",
+    "text": "Leaf blower at 6am on Riverside Dr. Every single morning this week."
+  },
+  {
+    "id": "SR-100089",
+    "received_at": "2026-02-13T16:18:00.000Z",
+    "ward": "Knoxdale-Merivale",
+    "channel": "email",
+    "reported_category": "",
+    "text": "New LED streetlight on Baseline Rd is way too bright, shines straight into bedroom window."
+  },
+  {
+    "id": "SR-100095",
+    "received_at": "2026-02-14T01:22:00.000Z",
+    "ward": "Stittsville",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Water pressure has been very low for two days on Walkley Rd in Stittsville."
+  },
+  {
+    "id": "SR-100085",
+    "received_at": "2026-02-14T01:57:00.000Z",
+    "ward": "Gloucester-Southgate",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "Honestly, just venting at this point — When is the residential plow coming to Gloucester-Southgate? It's been 36 hours since the storm ended."
+  },
+  {
+    "id": "SR-100108",
+    "received_at": "2026-02-15T13:48:00.000Z",
+    "ward": "Gloucester-Southgate",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Off-leash dog at the playground on Cyrville Rd chased my kids. Owner refuses to leash it."
+  },
+  {
+    "id": "SR-100107",
+    "received_at": "2026-02-15T18:13:00.000Z",
+    "ward": "Stittsville",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "Snow route violation — vehicle parked on Preston St in Stittsville, plow can't get through."
+  },
+  {
+    "id": "SR-100102",
+    "received_at": "2026-02-16T15:13:00.000Z",
+    "ward": "Orleans East-Cumberland",
+    "channel": "web",
+    "reported_category": "",
+    "text": "I am extremely frustrated. Reported a pothole here three weeks ago and nothing has been done. Heron Rd near the park."
+  },
+  {
+    "id": "SR-100110",
+    "received_at": "2026-02-16T18:07:00.000Z",
+    "ward": "River",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "This is unacceptable. Water pressure has been very low for two days on Greenbank Rd in River."
+  },
+  {
+    "id": "SR-100109",
+    "received_at": "2026-02-16T23:20:00.000Z",
+    "ward": "Rideau-Vanier",
+    "channel": "email",
+    "reported_category": "",
+    "text": "Park bench at the lookout in Rideau-Vanier has been smashed for weeks."
+  },
+  {
+    "id": "SR-100100",
+    "received_at": "2026-02-17T16:51:00.000Z",
+    "ward": "Kanata North",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Honestly, just venting at this point — Need bulky-item pickup arranged for an old couch — when can someone come to Somerset St W in Kanata North?"
+  },
+  {
+    "id": "SR-100113",
+    "received_at": "2026-02-17T18:26:00.000Z",
+    "ward": "Bay",
+    "channel": "email",
+    "reported_category": "",
+    "text": "Need information about the building permit process for a backyard shed in Bay."
+  },
+  {
+    "id": "SR-100101",
+    "received_at": "2026-02-17T20:22:00.000Z",
+    "ward": "River",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "Reported a pothole here three weeks ago and nothing has been done. Baseline Rd near the park."
+  },
+  {
+    "id": "SR-100104",
+    "received_at": "2026-02-18T01:48:00.000Z",
+    "ward": "Gloucester-Southgate",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "Traffic signal flashing red at Hunt Club Rd intersection — needs maintenance."
+  },
+  {
+    "id": "SR-100105",
+    "received_at": "2026-02-18T01:50:00.000Z",
+    "ward": "Kitchissippi",
+    "channel": "web",
+    "reported_category": "",
+    "text": "Dog barking non-stop in backyard on Bronson Ave for 3+ hours every day. Owner does nothing."
+  },
+  {
+    "id": "SR-100103",
+    "received_at": "2026-02-18T17:37:00.000Z",
+    "ward": "Kitchissippi",
+    "channel": "email",
+    "reported_category": "",
+    "text": "Honestly, just venting at this point — City plow took out my mailbox on Innes Rd. Need someone to assess damage."
+  },
+  {
+    "id": "SR-100112",
+    "received_at": "2026-02-18T20:04:00.000Z",
+    "ward": "Kanata North",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "This is unacceptable. Bus stop sign at Hunt Club Rd and the side road has been knocked over since last week."
+  },
+  {
+    "id": "SR-100099",
+    "received_at": "2026-02-20T18:58:00.000Z",
+    "ward": "Rideau-Vanier",
+    "channel": "web",
+    "reported_category": "",
+    "text": "Need bulky-item pickup arranged for an old couch — when can someone come to Iris St in Rideau-Vanier?"
+  },
+  {
+    "id": "SR-100111",
+    "received_at": "2026-02-21T14:20:00.000Z",
+    "ward": "Stittsville",
+    "channel": "web",
+    "reported_category": "",
+    "text": "Vandalism on the city sign at Stittsville — spray painted over."
+  },
+  {
+    "id": "SR-100106",
+    "received_at": "2026-02-21T23:36:00.000Z",
+    "ward": "Bay",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "This is unacceptable. Leaf blower at 6am on St-Laurent Blvd. Every single morning this week."
+  },
+  {
+    "id": "SR-100128",
+    "received_at": "2026-02-23T13:05:00.000Z",
+    "ward": "Barrhaven East",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "This is unacceptable. How do I sign up for emergency alerts for the city?"
+  },
+  {
+    "id": "SR-100122",
+    "received_at": "2026-02-23T22:05:00.000Z",
+    "ward": "Kitchissippi",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Quick note — Abandoned vehicle on Bronson Ave — flat tires, expired plates, hasn't moved in a month."
+  },
+  {
+    "id": "SR-100114",
+    "received_at": "2026-02-24T01:17:00.000Z",
+    "ward": "Gloucester-Southgate",
+    "channel": "email",
+    "reported_category": "",
+    "text": "Recycling truck dropped paper all over the road on Walkley Rd and didn't come back to clean it."
+  },
+  {
+    "id": "SR-100124",
+    "received_at": "2026-02-24T16:54:00.000Z",
+    "ward": "Kanata North",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "Honestly, just venting at this point — Tree on city boulevard at Preston St has dead branches hanging over the sidewalk."
+  },
+  {
+    "id": "SR-100127",
+    "received_at": "2026-02-24T17:27:00.000Z",
+    "ward": "Knoxdale-Merivale",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "Please help, Bus stop on Baseline Rd has no shelter and no schedule posted."
+  },
+  {
+    "id": "SR-100123",
+    "received_at": "2026-02-26T12:34:00.000Z",
+    "ward": "Kitchissippi",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "Please help, Aggressive dog on Merivale Rd lunging at the fence whenever anyone walks by."
+  },
+  {
+    "id": "SR-100121",
+    "received_at": "2026-02-26T13:34:00.000Z",
+    "ward": "Kitchissippi",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Loud party next door on Cyrville Rd in Kitchissippi. Bass thumping, can't sleep, it's past 1am."
+  },
+  {
+    "id": "SR-100117",
+    "received_at": "2026-02-26T15:16:00.000Z",
+    "ward": "Rideau-Vanier",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "Dangerous pothole right at a crosswalk on Wellington St W. Cyclist nearly went over the bars yesterday."
+  },
+  {
+    "id": "SR-100118",
+    "received_at": "2026-02-26T19:43:00.000Z",
+    "ward": "Barrhaven East",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "I am extremely frustrated. Sidewalk on Greenbank Rd in Barrhaven East hasn't been cleared since the storm. Seniors can't get to the bus stop."
+  },
+  {
+    "id": "SR-100119",
+    "received_at": "2026-02-26T20:03:00.000Z",
+    "ward": "Orleans East-Cumberland",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "This is unacceptable. Traffic signal flashing red at Iris St intersection — needs maintenance."
+  },
+  {
+    "id": "SR-100126",
+    "received_at": "2026-02-26T21:08:00.000Z",
+    "ward": "Kitchissippi",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Vandalism on the city sign at Kitchissippi — spray painted over."
+  },
+  {
+    "id": "SR-100125",
+    "received_at": "2026-02-28T12:37:00.000Z",
+    "ward": "River",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Please help, Water main break on Russell Rd — water gushing into the street, please respond."
+  },
+  {
+    "id": "SR-100115",
+    "received_at": "2026-02-28T13:03:00.000Z",
+    "ward": "Barrhaven East",
+    "channel": "email",
+    "reported_category": "",
+    "text": "Honestly, just venting at this point — Garbage was not picked up today on Bank St in Barrhaven East. Bins were out by 6am as usual. This is the second week in a row."
+  },
+  {
+    "id": "SR-100120",
+    "received_at": "2026-02-28T17:41:00.000Z",
+    "ward": "Knoxdale-Merivale",
+    "channel": "email",
+    "reported_category": "",
+    "text": "Honestly, just venting at this point — Dog barking non-stop in backyard on Innes Rd for 3+ hours every day. Owner does nothing."
+  },
+  {
+    "id": "SR-100116",
+    "received_at": "2026-02-28T23:54:00.000Z",
+    "ward": "Knoxdale-Merivale",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "There's a sinkhole forming on Hunt Club Rd in Knoxdale-Merivale. Getting bigger every day, going to swallow a car soon."
+  },
+  {
+    "id": "SR-100137",
+    "received_at": "2026-03-01T16:55:00.000Z",
+    "ward": "Bay",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Cars constantly parked too close to the fire hydrant on Wellington St W."
+  },
+  {
+    "id": "SR-100143",
+    "received_at": "2026-03-01T22:38:00.000Z",
+    "ward": "Kanata North",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Question about my property tax bill — who do I talk to?"
+  },
+  {
+    "id": "SR-100141",
+    "received_at": "2026-03-02T12:30:00.000Z",
+    "ward": "Kanata North",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "This is unacceptable. Public washroom at the park near Wellington St W has graffiti inside and out."
+  },
+  {
+    "id": "SR-100133",
+    "received_at": "2026-03-02T17:03:00.000Z",
+    "ward": "River",
+    "channel": "email",
+    "reported_category": "",
+    "text": "No salt put down on Greenbank Rd hill — completely sheet of ice this morning."
+  },
+  {
+    "id": "SR-100132",
+    "received_at": "2026-03-02T19:51:00.000Z",
+    "ward": "Bay",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Honestly, just venting at this point — Dangerous pothole right at a crosswalk on Bank St. Cyclist nearly went over the bars yesterday."
+  },
+  {
+    "id": "SR-100134",
+    "received_at": "2026-03-02T21:41:00.000Z",
+    "ward": "Stittsville",
+    "channel": "web",
+    "reported_category": "",
+    "text": "Three streetlights in a row out on Heron Rd in Stittsville."
+  },
+  {
+    "id": "SR-100138",
+    "received_at": "2026-03-03T20:05:00.000Z",
+    "ward": "Orleans East-Cumberland",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "I am extremely frustrated. Off-leash dog at the playground on Carling Ave chased my kids. Owner refuses to leash it."
+  },
+  {
+    "id": "SR-100135",
+    "received_at": "2026-03-04T17:34:00.000Z",
+    "ward": "Orleans East-Cumberland",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Quick note — Loud party next door on Bronson Ave in Orleans East-Cumberland. Bass thumping, can't sleep, it's past 1am."
+  },
+  {
+    "id": "SR-100139",
+    "received_at": "2026-03-05T22:22:00.000Z",
+    "ward": "Orleans East-Cumberland",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "Park bench at the lookout in Orleans East-Cumberland has been smashed for weeks."
+  },
+  {
+    "id": "SR-100131",
+    "received_at": "2026-03-06T00:08:00.000Z",
+    "ward": "Gloucester-Southgate",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Dangerous pothole right at a crosswalk on Russell Rd. Cyclist nearly went over the bars yesterday."
+  },
+  {
+    "id": "SR-100136",
+    "received_at": "2026-03-06T01:54:00.000Z",
+    "ward": "Stittsville",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Please help, Construction crew on Preston St started jackhammering at 6:30am. By-law says 7am earliest."
+  },
+  {
+    "id": "SR-100130",
+    "received_at": "2026-03-06T22:42:00.000Z",
+    "ward": "Kanata North",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "Contamination tag on my blue bin but I don't know what was wrong. Can someone explain the rules?"
+  },
+  {
+    "id": "SR-100142",
+    "received_at": "2026-03-07T15:57:00.000Z",
+    "ward": "Barrhaven East",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "I am extremely frustrated. OC Transpo route past Barrhaven East keeps skipping my stop on Bronson Ave."
+  },
+  {
+    "id": "SR-100140",
+    "received_at": "2026-03-07T23:00:00.000Z",
+    "ward": "Bay",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "Water pressure has been very low for two days on Merivale Rd in Bay."
+  },
+  {
+    "id": "SR-100129",
+    "received_at": "2026-03-08T00:18:00.000Z",
+    "ward": "Capital",
+    "channel": "email",
+    "reported_category": "",
+    "text": "My green bin has been sitting at the curb since Tuesday. Crew skipped our whole block on St-Laurent Blvd."
+  },
+  {
+    "id": "SR-100144",
+    "received_at": "2026-03-08T15:01:00.000Z",
+    "ward": "Gloucester-Southgate",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Please help, Contamination tag on my blue bin but I don't know what was wrong. Can someone explain the rules?"
+  },
+  {
+    "id": "SR-100157",
+    "received_at": "2026-03-08T18:24:00.000Z",
+    "ward": "Bay",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Bus stop sign at Booth St and the side road has been knocked over since last week."
+  },
+  {
+    "id": "SR-100153",
+    "received_at": "2026-03-09T13:19:00.000Z",
+    "ward": "Knoxdale-Merivale",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Aggressive dog on Innes Rd lunging at the fence whenever anyone walks by."
+  },
+  {
+    "id": "SR-100145",
+    "received_at": "2026-03-10T12:00:00.000Z",
+    "ward": "Barrhaven East",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Need bulky-item pickup arranged for an old couch — when can someone come to Russell Rd in Barrhaven East?"
+  },
+  {
+    "id": "SR-100150",
+    "received_at": "2026-03-10T17:46:00.000Z",
+    "ward": "River",
+    "channel": "web",
+    "reported_category": "",
+    "text": "Construction crew on Carling Ave started jackhammering at 6:30am. By-law says 7am earliest."
+  },
+  {
+    "id": "SR-100149",
+    "received_at": "2026-03-10T21:09:00.000Z",
+    "ward": "Barrhaven East",
+    "channel": "web",
+    "reported_category": "",
+    "text": "New LED streetlight on Smyth Rd is way too bright, shines straight into bedroom window."
+  },
+  {
+    "id": "SR-100146",
+    "received_at": "2026-03-11T16:26:00.000Z",
+    "ward": "Kitchissippi",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Please help, Massive pothole on Smyth Rd just east of the intersection. Hit it this morning and dented my rim. Please fix urgently."
+  },
+  {
+    "id": "SR-100147",
+    "received_at": "2026-03-11T23:07:00.000Z",
+    "ward": "Somerset",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Please help, Massive pothole on Smyth Rd just east of the intersection. Hit it this morning and dented my rim. Please fix urgently."
+  },
+  {
+    "id": "SR-100152",
+    "received_at": "2026-03-12T00:36:00.000Z",
+    "ward": "Gloucester-Southgate",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "This is unacceptable. Snow route violation — vehicle parked on Bank St in Gloucester-Southgate, plow can't get through."
+  },
+  {
+    "id": "SR-100148",
+    "received_at": "2026-03-12T21:53:00.000Z",
+    "ward": "Knoxdale-Merivale",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "City plow took out my mailbox on Booth St. Need someone to assess damage."
+  },
+  {
+    "id": "SR-100158",
+    "received_at": "2026-03-12T22:13:00.000Z",
+    "ward": "Gloucester-Southgate",
+    "channel": "web",
+    "reported_category": "",
+    "text": "Question about my property tax bill — who do I talk to?"
+  },
+  {
+    "id": "SR-100155",
+    "received_at": "2026-03-13T22:31:00.000Z",
+    "ward": "River",
+    "channel": "email",
+    "reported_category": "",
+    "text": "This is unacceptable. Storm drain blocked on Merivale Rd, road floods every rain."
+  },
+  {
+    "id": "SR-100156",
+    "received_at": "2026-03-14T11:15:00.000Z",
+    "ward": "Orleans East-Cumberland",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "Park bench tagged with offensive language on Iris St, kids walk by every day."
+  },
+  {
+    "id": "SR-100154",
+    "received_at": "2026-03-14T14:14:00.000Z",
+    "ward": "Orleans East-Cumberland",
+    "channel": "web",
+    "reported_category": "",
+    "text": "Playground swings broken at the park on Bank St. Chains snapped, dangerous for kids."
+  },
+  {
+    "id": "SR-100151",
+    "received_at": "2026-03-14T22:07:00.000Z",
+    "ward": "Capital",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "Outdoor patio at the bar on Walkley Rd has live music until 2am — way past noise limits."
+  },
+  {
+    "id": "SR-100173",
+    "received_at": "2026-03-15T11:44:00.000Z",
+    "ward": "Barrhaven East",
+    "channel": "email",
+    "reported_category": "",
+    "text": "Pedestrian crossing signal at Greenbank Rd is stuck on red — never changes for walkers."
+  },
+  {
+    "id": "SR-100171",
+    "received_at": "2026-03-15T13:58:00.000Z",
+    "ward": "Orleans East-Cumberland",
+    "channel": "web",
+    "reported_category": "",
+    "text": "Massive pothole on Booth St just east of the intersection. Hit it this morning and dented my rim. Please fix urgently."
+  },
+  {
+    "id": "SR-100169",
+    "received_at": "2026-03-15T15:09:00.000Z",
+    "ward": "Kitchissippi",
+    "channel": "email",
+    "reported_category": "",
+    "text": "Dangerous pothole right at a crosswalk on Carling Ave. Cyclist nearly went over the bars yesterday."
+  },
+  {
+    "id": "SR-100160",
+    "received_at": "2026-03-15T20:01:00.000Z",
+    "ward": "Capital",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "My green bin has been sitting at the curb since Tuesday. Crew skipped our whole block on Cyrville Rd."
+  },
+  {
+    "id": "SR-100161",
+    "received_at": "2026-03-15T22:56:00.000Z",
+    "ward": "Bay",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Please help, There's a sinkhole forming on Carling Ave in Bay. Getting bigger every day, going to swallow a car soon."
+  },
+  {
+    "id": "SR-100174",
+    "received_at": "2026-03-17T15:36:00.000Z",
+    "ward": "Capital",
+    "channel": "email",
+    "reported_category": "",
+    "text": "Loud party next door on Riverside Dr in Capital. Bass thumping, can't sleep, it's past 1am."
+  },
+  {
+    "id": "SR-100176",
+    "received_at": "2026-03-17T16:15:00.000Z",
+    "ward": "Stittsville",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Snow route violation — vehicle parked on Booth St in Stittsville, plow can't get through."
+  },
+  {
+    "id": "SR-100177",
+    "received_at": "2026-03-17T18:32:00.000Z",
+    "ward": "Kanata North",
+    "channel": "web",
+    "reported_category": "",
+    "text": "Off-leash dog at the playground on St-Laurent Blvd chased my kids. Owner refuses to leash it."
+  },
+  {
+    "id": "SR-100170",
+    "received_at": "2026-03-18T17:13:00.000Z",
+    "ward": "Knoxdale-Merivale",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Dangerous pothole right at a crosswalk on Preston St. Cyclist nearly went over the bars yesterday."
+  },
+  {
+    "id": "SR-100178",
+    "received_at": "2026-03-18T18:34:00.000Z",
+    "ward": "Orleans East-Cumberland",
+    "channel": "email",
+    "reported_category": "",
+    "text": "Quick note — Huge tree branch fell across the path in the park near Walkley Rd in Orleans East-Cumberland."
+  },
+  {
+    "id": "SR-100168",
+    "received_at": "2026-03-18T20:56:00.000Z",
+    "ward": "Stittsville",
+    "channel": "email",
+    "reported_category": "",
+    "text": "Honestly, just venting at this point — Massive pothole on Baseline Rd just east of the intersection. Hit it this morning and dented my rim. Please fix urgently."
+  },
+  {
+    "id": "SR-100165",
+    "received_at": "2026-03-18T22:58:00.000Z",
+    "ward": "River",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Dangerous pothole right at a crosswalk on Walkley Rd. Cyclist nearly went over the bars yesterday."
+  },
+  {
+    "id": "SR-100180",
+    "received_at": "2026-03-18T23:48:00.000Z",
+    "ward": "Rideau-Vanier",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Public washroom at the park near Iris St has graffiti inside and out."
+  },
+  {
+    "id": "SR-100175",
+    "received_at": "2026-03-18T23:49:00.000Z",
+    "ward": "Rideau-Vanier",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Loud party next door on Somerset St W in Rideau-Vanier. Bass thumping, can't sleep, it's past 1am."
+  },
+  {
+    "id": "SR-100172",
+    "received_at": "2026-03-19T13:49:00.000Z",
+    "ward": "River",
+    "channel": "email",
+    "reported_category": "",
+    "text": "Plow buried my driveway again with a huge windrow. Booth St. This is unacceptable."
+  },
+  {
+    "id": "SR-100163",
+    "received_at": "2026-03-19T14:56:00.000Z",
+    "ward": "Gloucester-Southgate",
+    "channel": "web",
+    "reported_category": "",
+    "text": "I am extremely frustrated. Dangerous pothole right at a crosswalk on Riverside Dr. Cyclist nearly went over the bars yesterday."
+  },
+  {
+    "id": "SR-100166",
+    "received_at": "2026-03-19T22:38:00.000Z",
+    "ward": "Capital",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "There's a sinkhole forming on Preston St in Capital. Getting bigger every day, going to swallow a car soon."
+  },
+  {
+    "id": "SR-100181",
+    "received_at": "2026-03-20T12:55:00.000Z",
+    "ward": "Barrhaven East",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "OC Transpo route past Barrhaven East keeps skipping my stop on Somerset St W."
+  },
+  {
+    "id": "SR-100162",
+    "received_at": "2026-03-20T20:10:00.000Z",
+    "ward": "Barrhaven East",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Honestly, just venting at this point — Dangerous pothole right at a crosswalk on Riverside Dr. Cyclist nearly went over the bars yesterday."
+  },
+  {
+    "id": "SR-100179",
+    "received_at": "2026-03-20T23:29:00.000Z",
+    "ward": "Kanata North",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "This is unacceptable. Fire hydrant leaking on Iris St — small but constant flow."
+  },
+  {
+    "id": "SR-100159",
+    "received_at": "2026-03-21T14:47:00.000Z",
+    "ward": "Kitchissippi",
+    "channel": "email",
+    "reported_category": "",
+    "text": "Honestly, just venting at this point — Garbage was not picked up today on Bank St in Kitchissippi. Bins were out by 6am as usual. This is the second week in a row."
+  },
+  {
+    "id": "SR-100182",
+    "received_at": "2026-03-21T17:57:00.000Z",
+    "ward": "Knoxdale-Merivale",
+    "channel": "email",
+    "reported_category": "",
+    "text": "Where can I view minutes from the latest council meeting?"
+  },
+  {
+    "id": "SR-100164",
+    "received_at": "2026-03-21T21:08:00.000Z",
+    "ward": "Gloucester-Southgate",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Please help, Multiple potholes on the Gloucester-Southgate stretch of Russell Rd. The whole road needs repaving honestly."
+  },
+  {
+    "id": "SR-100167",
+    "received_at": "2026-03-21T23:36:00.000Z",
+    "ward": "Bay",
+    "channel": "email",
+    "reported_category": "",
+    "text": "Honestly, just venting at this point — There's a sinkhole forming on Somerset St W in Bay. Getting bigger every day, going to swallow a car soon."
+  },
+  {
+    "id": "SR-100194",
+    "received_at": "2026-03-22T20:17:00.000Z",
+    "ward": "Capital",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Please help, There's a sinkhole forming on Cyrville Rd in Capital. Getting bigger every day, going to swallow a car soon."
+  },
+  {
+    "id": "SR-100188",
+    "received_at": "2026-03-22T20:52:00.000Z",
+    "ward": "Gloucester-Southgate",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "There's a sinkhole forming on Riverside Dr in Gloucester-Southgate. Getting bigger every day, going to swallow a car soon."
+  },
+  {
+    "id": "SR-100191",
+    "received_at": "2026-03-22T23:39:00.000Z",
+    "ward": "Stittsville",
+    "channel": "web",
+    "reported_category": "",
+    "text": "I am extremely frustrated. Reported a pothole here three weeks ago and nothing has been done. Smyth Rd near the park."
+  },
+  {
+    "id": "SR-100192",
+    "received_at": "2026-03-23T00:53:00.000Z",
+    "ward": "Kanata North",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "This is unacceptable. There's a sinkhole forming on Hunt Club Rd in Kanata North. Getting bigger every day, going to swallow a car soon."
+  },
+  {
+    "id": "SR-100203",
+    "received_at": "2026-03-23T13:22:00.000Z",
+    "ward": "Stittsville",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "Honestly, just venting at this point — Water pressure has been very low for two days on Merivale Rd in Stittsville."
+  },
+  {
+    "id": "SR-100185",
+    "received_at": "2026-03-23T14:51:00.000Z",
+    "ward": "River",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Dangerous pothole right at a crosswalk on Iris St. Cyclist nearly went over the bars yesterday."
+  },
+  {
+    "id": "SR-100206",
+    "received_at": "2026-03-23T16:23:00.000Z",
+    "ward": "Capital",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "This is unacceptable. Where can I view minutes from the latest council meeting?"
+  },
+  {
+    "id": "SR-100187",
+    "received_at": "2026-03-23T23:37:00.000Z",
+    "ward": "Capital",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "There's a sinkhole forming on Merivale Rd in Capital. Getting bigger every day, going to swallow a car soon."
+  },
+  {
+    "id": "SR-100196",
+    "received_at": "2026-03-24T17:01:00.000Z",
+    "ward": "River",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Plow buried my driveway again with a huge windrow. Hunt Club Rd. This is unacceptable."
+  },
+  {
+    "id": "SR-100204",
+    "received_at": "2026-03-24T20:33:00.000Z",
+    "ward": "Kitchissippi",
+    "channel": "email",
+    "reported_category": "",
+    "text": "Honestly, just venting at this point — Graffiti tagging on the bus shelter at Wellington St W. Needs to be cleaned up."
+  },
+  {
+    "id": "SR-100183",
+    "received_at": "2026-03-24T21:55:00.000Z",
+    "ward": "Rideau-Vanier",
+    "channel": "web",
+    "reported_category": "",
+    "text": "Contamination tag on my blue bin but I don't know what was wrong. Can someone explain the rules?"
+  },
+  {
+    "id": "SR-100193",
+    "received_at": "2026-03-24T22:12:00.000Z",
+    "ward": "Stittsville",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Multiple potholes on the Stittsville stretch of Walkley Rd. The whole road needs repaving honestly."
+  },
+  {
+    "id": "SR-100189",
+    "received_at": "2026-03-25T12:55:00.000Z",
+    "ward": "Rideau-Vanier",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Multiple potholes on the Rideau-Vanier stretch of St-Laurent Blvd. The whole road needs repaving honestly."
+  },
+  {
+    "id": "SR-100198",
+    "received_at": "2026-03-25T15:23:00.000Z",
+    "ward": "Rideau-Vanier",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "This is unacceptable. Construction crew on St-Laurent Blvd started jackhammering at 6:30am. By-law says 7am earliest."
+  },
+  {
+    "id": "SR-100200",
+    "received_at": "2026-03-25T21:14:00.000Z",
+    "ward": "Knoxdale-Merivale",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "Car has been parked on Somerset St W for 4+ days, blocking my driveway access."
+  },
+  {
+    "id": "SR-100186",
+    "received_at": "2026-03-26T12:41:00.000Z",
+    "ward": "Stittsville",
+    "channel": "email",
+    "reported_category": "",
+    "text": "Quick note — There's a sinkhole forming on Bank St in Stittsville. Getting bigger every day, going to swallow a car soon."
+  },
+  {
+    "id": "SR-100190",
+    "received_at": "2026-03-26T19:46:00.000Z",
+    "ward": "Bay",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Please help, Massive pothole on Walkley Rd just east of the intersection. Hit it this morning and dented my rim. Please fix urgently."
+  },
+  {
+    "id": "SR-100195",
+    "received_at": "2026-03-27T11:42:00.000Z",
+    "ward": "Kitchissippi",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Honestly, just venting at this point — Multiple potholes on the Kitchissippi stretch of Hunt Club Rd. The whole road needs repaving honestly."
+  },
+  {
+    "id": "SR-100205",
+    "received_at": "2026-03-27T15:20:00.000Z",
+    "ward": "Stittsville",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "Bus stop sign at Russell Rd and the side road has been knocked over since last week."
+  },
+  {
+    "id": "SR-100197",
+    "received_at": "2026-03-27T15:25:00.000Z",
+    "ward": "Gloucester-Southgate",
+    "channel": "web",
+    "reported_category": "",
+    "text": "This is unacceptable. Pedestrian crossing signal at Booth St is stuck on red — never changes for walkers."
+  },
+  {
+    "id": "SR-100199",
+    "received_at": "2026-03-27T16:00:00.000Z",
+    "ward": "Capital",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Loud party next door on Booth St in Capital. Bass thumping, can't sleep, it's past 1am."
+  },
+  {
+    "id": "SR-100184",
+    "received_at": "2026-03-27T18:06:00.000Z",
+    "ward": "Bay",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "My green bin has been sitting at the curb since Tuesday. Crew skipped our whole block on Hunt Club Rd."
+  },
+  {
+    "id": "SR-100201",
+    "received_at": "2026-03-28T18:50:00.000Z",
+    "ward": "Capital",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Quick note — Coyote sighting near the Capital community pathway. Should be flagged for safety."
+  },
+  {
+    "id": "SR-100202",
+    "received_at": "2026-03-29T00:19:00.000Z",
+    "ward": "Knoxdale-Merivale",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Playground swings broken at the park on Walkley Rd. Chains snapped, dangerous for kids."
+  },
+  {
+    "id": "SR-100214",
+    "received_at": "2026-03-29T12:36:00.000Z",
+    "ward": "Knoxdale-Merivale",
+    "channel": "email",
+    "reported_category": "",
+    "text": "Dog barking non-stop in backyard on Somerset St W for 3+ hours every day. Owner does nothing."
+  },
+  {
+    "id": "SR-100207",
+    "received_at": "2026-03-29T15:12:00.000Z",
+    "ward": "Rideau-Vanier",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Contamination tag on my blue bin but I don't know what was wrong. Can someone explain the rules?"
+  },
+  {
+    "id": "SR-100208",
+    "received_at": "2026-03-29T18:04:00.000Z",
+    "ward": "Knoxdale-Merivale",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "I am extremely frustrated. Recycling truck dropped paper all over the road on Greenbank Rd and didn't come back to clean it."
+  },
+  {
+    "id": "SR-100218",
+    "received_at": "2026-03-29T22:46:00.000Z",
+    "ward": "Gloucester-Southgate",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Quick note — Sewer backup in the basement of property on Preston St. Need emergency service."
+  },
+  {
+    "id": "SR-100210",
+    "received_at": "2026-03-30T00:59:00.000Z",
+    "ward": "Bay",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "Honestly, just venting at this point — Dangerous pothole right at a crosswalk on Booth St. Cyclist nearly went over the bars yesterday."
+  },
+  {
+    "id": "SR-100221",
+    "received_at": "2026-03-30T13:26:00.000Z",
+    "ward": "Knoxdale-Merivale",
+    "channel": "web",
+    "reported_category": "",
+    "text": "Need information about the building permit process for a backyard shed in Knoxdale-Merivale."
+  },
+  {
+    "id": "SR-100211",
+    "received_at": "2026-03-31T19:28:00.000Z",
+    "ward": "River",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "No salt put down on St-Laurent Blvd hill — completely sheet of ice this morning."
+  },
+  {
+    "id": "SR-100215",
+    "received_at": "2026-04-01T00:45:00.000Z",
+    "ward": "Kitchissippi",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "I am extremely frustrated. Car has been parked on Merivale Rd for 4+ days, blocking my driveway access."
+  },
+  {
+    "id": "SR-100220",
+    "received_at": "2026-04-01T20:03:00.000Z",
+    "ward": "Kanata North",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "OC Transpo route past Kanata North keeps skipping my stop on Greenbank Rd."
+  },
+  {
+    "id": "SR-100217",
+    "received_at": "2026-04-01T22:31:00.000Z",
+    "ward": "Kitchissippi",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "I am extremely frustrated. Playground swings broken at the park on Bank St. Chains snapped, dangerous for kids."
+  },
+  {
+    "id": "SR-100212",
+    "received_at": "2026-04-01T22:58:00.000Z",
+    "ward": "Kitchissippi",
+    "channel": "web",
+    "reported_category": "",
+    "text": "This is unacceptable. Streetlight at Smyth Rd and the corner has been out for over a week. Very dark, feels unsafe."
+  },
+  {
+    "id": "SR-100213",
+    "received_at": "2026-04-02T23:52:00.000Z",
+    "ward": "Kitchissippi",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Honestly, just venting at this point — Dog barking non-stop in backyard on Merivale Rd for 3+ hours every day. Owner does nothing."
+  },
+  {
+    "id": "SR-100209",
+    "received_at": "2026-04-03T14:21:00.000Z",
+    "ward": "Knoxdale-Merivale",
+    "channel": "email",
+    "reported_category": "",
+    "text": "Honestly, just venting at this point — Massive pothole on Merivale Rd just east of the intersection. Hit it this morning and dented my rim. Please fix urgently."
+  },
+  {
+    "id": "SR-100216",
+    "received_at": "2026-04-03T21:31:00.000Z",
+    "ward": "Barrhaven East",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Skunk family living under my porch on Somerset St W — who do I call about this?"
+  },
+  {
+    "id": "SR-100219",
+    "received_at": "2026-04-04T00:08:00.000Z",
+    "ward": "Knoxdale-Merivale",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Graffiti tagging on the bus shelter at Baseline Rd. Needs to be cleaned up."
+  },
+  {
+    "id": "SR-100228",
+    "received_at": "2026-04-05T15:49:00.000Z",
+    "ward": "Stittsville",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "I am extremely frustrated. Dog barking non-stop in backyard on Wellington St W for 3+ hours every day. Owner does nothing."
+  },
+  {
+    "id": "SR-100226",
+    "received_at": "2026-04-06T13:21:00.000Z",
+    "ward": "River",
+    "channel": "email",
+    "reported_category": "",
+    "text": "Quick note — When is the residential plow coming to River? It's been 36 hours since the storm ended."
+  },
+  {
+    "id": "SR-100233",
+    "received_at": "2026-04-08T18:17:00.000Z",
+    "ward": "Gloucester-Southgate",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Honestly, just venting at this point — Fire hydrant leaking on St-Laurent Blvd — small but constant flow."
+  },
+  {
+    "id": "SR-100230",
+    "received_at": "2026-04-08T20:15:00.000Z",
+    "ward": "Kitchissippi",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Honestly, just venting at this point — Snow route violation — vehicle parked on Hunt Club Rd in Kitchissippi, plow can't get through."
+  },
+  {
+    "id": "SR-100223",
+    "received_at": "2026-04-09T12:22:00.000Z",
+    "ward": "Rideau-Vanier",
+    "channel": "email",
+    "reported_category": "",
+    "text": "I am extremely frustrated. Recycling truck dropped paper all over the road on Riverside Dr and didn't come back to clean it."
+  },
+  {
+    "id": "SR-100222",
+    "received_at": "2026-04-09T19:06:00.000Z",
+    "ward": "Rideau-Vanier",
+    "channel": "web",
+    "reported_category": "",
+    "text": "Please help, Recycling truck dropped paper all over the road on Carling Ave and didn't come back to clean it."
+  },
+  {
+    "id": "SR-100234",
+    "received_at": "2026-04-09T19:41:00.000Z",
+    "ward": "Kanata North",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "This is unacceptable. Graffiti tagging on the bus shelter at Wellington St W. Needs to be cleaned up."
+  },
+  {
+    "id": "SR-100232",
+    "received_at": "2026-04-09T21:06:00.000Z",
+    "ward": "Barrhaven East",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Please help, Park bench at the lookout in Barrhaven East has been smashed for weeks."
+  },
+  {
+    "id": "SR-100227",
+    "received_at": "2026-04-09T22:44:00.000Z",
+    "ward": "Somerset",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "New LED streetlight on Somerset St W is way too bright, shines straight into bedroom window."
+  },
+  {
+    "id": "SR-100236",
+    "received_at": "2026-04-10T00:31:00.000Z",
+    "ward": "Stittsville",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Question about my property tax bill — who do I talk to?"
+  },
+  {
+    "id": "SR-100235",
+    "received_at": "2026-04-10T15:51:00.000Z",
+    "ward": "Rideau-Vanier",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "This is unacceptable. OC Transpo route past Rideau-Vanier keeps skipping my stop on St-Laurent Blvd."
+  },
+  {
+    "id": "SR-100225",
+    "received_at": "2026-04-10T16:24:00.000Z",
+    "ward": "Rideau-Vanier",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Dangerous pothole right at a crosswalk on Iris St. Cyclist nearly went over the bars yesterday."
+  },
+  {
+    "id": "SR-100224",
+    "received_at": "2026-04-10T17:59:00.000Z",
+    "ward": "Rideau-Vanier",
+    "channel": "email",
+    "reported_category": "",
+    "text": "This is unacceptable. Reported a pothole here three weeks ago and nothing has been done. Cyrville Rd near the park."
+  },
+  {
+    "id": "SR-100231",
+    "received_at": "2026-04-11T18:04:00.000Z",
+    "ward": "Stittsville",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Skunk family living under my porch on Russell Rd — who do I call about this?"
+  },
+  {
+    "id": "SR-100229",
+    "received_at": "2026-04-11T18:43:00.000Z",
+    "ward": "Gloucester-Southgate",
+    "channel": "email",
+    "reported_category": "",
+    "text": "I am extremely frustrated. Leaf blower at 6am on Hunt Club Rd. Every single morning this week."
+  },
+  {
+    "id": "SR-100240",
+    "received_at": "2026-04-12T12:47:00.000Z",
+    "ward": "River",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "This is unacceptable. Massive pothole on Baseline Rd just east of the intersection. Hit it this morning and dented my rim. Please fix urgently."
+  },
+  {
+    "id": "SR-100247",
+    "received_at": "2026-04-12T12:54:00.000Z",
+    "ward": "Knoxdale-Merivale",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Splash pad at the Knoxdale-Merivale park isn't working. Water just trickles."
+  },
+  {
+    "id": "SR-100242",
+    "received_at": "2026-04-12T13:01:00.000Z",
+    "ward": "Capital",
+    "channel": "email",
+    "reported_category": "",
+    "text": "Honestly, just venting at this point — New LED streetlight on Hunt Club Rd is way too bright, shines straight into bedroom window."
+  },
+  {
+    "id": "SR-100249",
+    "received_at": "2026-04-12T16:35:00.000Z",
+    "ward": "Rideau-Vanier",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Quick note — Park bench tagged with offensive language on Iris St, kids walk by every day."
+  },
+  {
+    "id": "SR-100237",
+    "received_at": "2026-04-12T16:37:00.000Z",
+    "ward": "Bay",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "This is unacceptable. Need bulky-item pickup arranged for an old couch — when can someone come to Heron Rd in Bay?"
+  },
+  {
+    "id": "SR-100250",
+    "received_at": "2026-04-13T11:46:00.000Z",
+    "ward": "Rideau-Vanier",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "I am extremely frustrated. Bus stop on Heron Rd has no shelter and no schedule posted."
+  },
+  {
+    "id": "SR-100248",
+    "received_at": "2026-04-13T13:10:00.000Z",
+    "ward": "Rideau-Vanier",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Honestly, just venting at this point — Storm drain blocked on Booth St, road floods every rain."
+  },
+  {
+    "id": "SR-100251",
+    "received_at": "2026-04-13T16:25:00.000Z",
+    "ward": "Barrhaven East",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Just trying to find out what time the city hall is open this week."
+  },
+  {
+    "id": "SR-100243",
+    "received_at": "2026-04-13T20:23:00.000Z",
+    "ward": "Somerset",
+    "channel": "web",
+    "reported_category": "",
+    "text": "I am extremely frustrated. Construction crew on Bronson Ave started jackhammering at 6:30am. By-law says 7am earliest."
+  },
+  {
+    "id": "SR-100244",
+    "received_at": "2026-04-14T13:42:00.000Z",
+    "ward": "River",
+    "channel": "web",
+    "reported_category": "",
+    "text": "Leaf blower at 6am on Booth St. Every single morning this week."
+  },
+  {
+    "id": "SR-100238",
+    "received_at": "2026-04-15T11:36:00.000Z",
+    "ward": "Gloucester-Southgate",
+    "channel": "email",
+    "reported_category": "",
+    "text": "I am extremely frustrated. Contamination tag on my blue bin but I don't know what was wrong. Can someone explain the rules?"
+  },
+  {
+    "id": "SR-100239",
+    "received_at": "2026-04-15T16:05:00.000Z",
+    "ward": "Stittsville",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Multiple potholes on the Stittsville stretch of Wellington St W. The whole road needs repaving honestly."
+  },
+  {
+    "id": "SR-100245",
+    "received_at": "2026-04-17T20:20:00.000Z",
+    "ward": "Orleans East-Cumberland",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Snow route violation — vehicle parked on Smyth Rd in Orleans East-Cumberland, plow can't get through."
+  },
+  {
+    "id": "SR-100241",
+    "received_at": "2026-04-17T23:45:00.000Z",
+    "ward": "Capital",
+    "channel": "email",
+    "reported_category": "",
+    "text": "This is unacceptable. No salt put down on Iris St hill — completely sheet of ice this morning."
+  },
+  {
+    "id": "SR-100246",
+    "received_at": "2026-04-18T22:00:00.000Z",
+    "ward": "Gloucester-Southgate",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "Honestly, just venting at this point — Coyote sighting near the Gloucester-Southgate community pathway. Should be flagged for safety."
+  },
+  {
+    "id": "SR-100257",
+    "received_at": "2026-04-19T13:51:00.000Z",
+    "ward": "Barrhaven East",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Please help, Traffic signal flashing red at Merivale Rd intersection — needs maintenance."
+  },
+  {
+    "id": "SR-100259",
+    "received_at": "2026-04-20T14:21:00.000Z",
+    "ward": "Barrhaven East",
+    "channel": "web",
+    "reported_category": "",
+    "text": "Construction crew on Innes Rd started jackhammering at 6:30am. By-law says 7am earliest."
+  },
+  {
+    "id": "SR-100260",
+    "received_at": "2026-04-20T21:49:00.000Z",
+    "ward": "Somerset",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "Please help, People parking on the lawn at the corner of Smyth Rd. Damaging the boulevard."
+  },
+  {
+    "id": "SR-100256",
+    "received_at": "2026-04-20T22:38:00.000Z",
+    "ward": "Barrhaven East",
+    "channel": "web",
+    "reported_category": "",
+    "text": "Plow buried my driveway again with a huge windrow. Smyth Rd. This is unacceptable."
+  },
+  {
+    "id": "SR-100254",
+    "received_at": "2026-04-21T16:32:00.000Z",
+    "ward": "Knoxdale-Merivale",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Dangerous pothole right at a crosswalk on Wellington St W. Cyclist nearly went over the bars yesterday."
+  },
+  {
+    "id": "SR-100262",
+    "received_at": "2026-04-21T16:32:00.000Z",
+    "ward": "Capital",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Please help, Huge tree branch fell across the path in the park near Preston St in Capital."
+  },
+  {
+    "id": "SR-100258",
+    "received_at": "2026-04-21T21:40:00.000Z",
+    "ward": "River",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Dog barking non-stop in backyard on Wellington St W for 3+ hours every day. Owner does nothing."
+  },
+  {
+    "id": "SR-100266",
+    "received_at": "2026-04-22T11:39:00.000Z",
+    "ward": "Gloucester-Southgate",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Quick note — Need information about the building permit process for a backyard shed in Gloucester-Southgate."
+  },
+  {
+    "id": "SR-100255",
+    "received_at": "2026-04-22T15:16:00.000Z",
+    "ward": "Barrhaven East",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Please help, There's a sinkhole forming on Greenbank Rd in Barrhaven East. Getting bigger every day, going to swallow a car soon."
+  },
+  {
+    "id": "SR-100264",
+    "received_at": "2026-04-23T14:51:00.000Z",
+    "ward": "River",
+    "channel": "web",
+    "reported_category": "",
+    "text": "Honestly, just venting at this point — Park bench tagged with offensive language on Carling Ave, kids walk by every day."
+  },
+  {
+    "id": "SR-100265",
+    "received_at": "2026-04-23T22:49:00.000Z",
+    "ward": "Orleans East-Cumberland",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Quick note — OC Transpo route past Orleans East-Cumberland keeps skipping my stop on Russell Rd."
+  },
+  {
+    "id": "SR-100261",
+    "received_at": "2026-04-24T00:10:00.000Z",
+    "ward": "River",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "Dead raccoon on Iris St for days, smell is awful. Needs pickup."
+  },
+  {
+    "id": "SR-100253",
+    "received_at": "2026-04-25T16:18:00.000Z",
+    "ward": "Somerset",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "My green bin has been sitting at the curb since Tuesday. Crew skipped our whole block on Riverside Dr."
+  },
+  {
+    "id": "SR-100252",
+    "received_at": "2026-04-25T21:07:00.000Z",
+    "ward": "Gloucester-Southgate",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Quick note — Recycling truck dropped paper all over the road on Merivale Rd and didn't come back to clean it."
+  },
+  {
+    "id": "SR-100263",
+    "received_at": "2026-04-25T22:09:00.000Z",
+    "ward": "Capital",
+    "channel": "web",
+    "reported_category": "",
+    "text": "This is unacceptable. Storm drain blocked on Iris St, road floods every rain."
+  },
+  {
+    "id": "SR-100278",
+    "received_at": "2026-04-26T14:30:00.000Z",
+    "ward": "Barrhaven East",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Fire hydrant leaking on St-Laurent Blvd — small but constant flow."
+  },
+  {
+    "id": "SR-100277",
+    "received_at": "2026-04-27T00:38:00.000Z",
+    "ward": "Kitchissippi",
+    "channel": "web",
+    "reported_category": "",
+    "text": "Playground swings broken at the park on Wellington St W. Chains snapped, dangerous for kids."
+  },
+  {
+    "id": "SR-100275",
+    "received_at": "2026-04-27T19:32:00.000Z",
+    "ward": "Stittsville",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "Cars constantly parked too close to the fire hydrant on Bronson Ave."
+  },
+  {
+    "id": "SR-100279",
+    "received_at": "2026-04-27T20:43:00.000Z",
+    "ward": "Rideau-Vanier",
+    "channel": "email",
+    "reported_category": "",
+    "text": "Public washroom at the park near Smyth Rd has graffiti inside and out."
+  },
+  {
+    "id": "SR-100272",
+    "received_at": "2026-04-27T23:42:00.000Z",
+    "ward": "Kanata North",
+    "channel": "web",
+    "reported_category": "",
+    "text": "I am extremely frustrated. Traffic signal flashing red at Innes Rd intersection — needs maintenance."
+  },
+  {
+    "id": "SR-100268",
+    "received_at": "2026-04-28T17:02:00.000Z",
+    "ward": "Capital",
+    "channel": "email",
+    "reported_category": "",
+    "text": "This is unacceptable. Recycling truck dropped paper all over the road on Preston St and didn't come back to clean it."
+  },
+  {
+    "id": "SR-100274",
+    "received_at": "2026-04-28T22:57:00.000Z",
+    "ward": "Gloucester-Southgate",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Dog barking non-stop in backyard on Booth St for 3+ hours every day. Owner does nothing."
+  },
+  {
+    "id": "SR-100281",
+    "received_at": "2026-04-29T18:24:00.000Z",
+    "ward": "Bay",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Quick note — Where can I view minutes from the latest council meeting?"
+  },
+  {
+    "id": "SR-100271",
+    "received_at": "2026-04-30T22:48:00.000Z",
+    "ward": "Knoxdale-Merivale",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "Quick note — City plow took out my mailbox on Walkley Rd. Need someone to assess damage."
+  },
+  {
+    "id": "SR-100267",
+    "received_at": "2026-05-01T14:45:00.000Z",
+    "ward": "Gloucester-Southgate",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "Contamination tag on my blue bin but I don't know what was wrong. Can someone explain the rules?"
+  },
+  {
+    "id": "SR-100276",
+    "received_at": "2026-05-01T16:18:00.000Z",
+    "ward": "Gloucester-Southgate",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "This is unacceptable. Aggressive dog on Greenbank Rd lunging at the fence whenever anyone walks by."
+  },
+  {
+    "id": "SR-100270",
+    "received_at": "2026-05-01T20:35:00.000Z",
+    "ward": "Somerset",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Reported a pothole here three weeks ago and nothing has been done. Smyth Rd near the park."
+  },
+  {
+    "id": "SR-100269",
+    "received_at": "2026-05-01T23:53:00.000Z",
+    "ward": "Knoxdale-Merivale",
+    "channel": "email",
+    "reported_category": "",
+    "text": "Dangerous pothole right at a crosswalk on Merivale Rd. Cyclist nearly went over the bars yesterday."
+  },
+  {
+    "id": "SR-100280",
+    "received_at": "2026-05-02T15:20:00.000Z",
+    "ward": "Kitchissippi",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "This is unacceptable. Bus stop sign at Cyrville Rd and the side road has been knocked over since last week."
+  },
+  {
+    "id": "SR-100273",
+    "received_at": "2026-05-03T00:04:00.000Z",
+    "ward": "Rideau-Vanier",
+    "channel": "web",
+    "reported_category": "",
+    "text": "Quick note — Leaf blower at 6am on Russell Rd. Every single morning this week."
+  },
+  {
+    "id": "SR-100290",
+    "received_at": "2026-05-03T11:33:00.000Z",
+    "ward": "Bay",
+    "channel": "email",
+    "reported_category": "",
+    "text": "Abandoned vehicle on Smyth Rd — flat tires, expired plates, hasn't moved in a month."
+  },
+  {
+    "id": "SR-100293",
+    "received_at": "2026-05-03T14:07:00.000Z",
+    "ward": "Capital",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "Storm drain blocked on Preston St, road floods every rain."
+  },
+  {
+    "id": "SR-100288",
+    "received_at": "2026-05-03T18:09:00.000Z",
+    "ward": "Stittsville",
+    "channel": "web",
+    "reported_category": "",
+    "text": "Outdoor patio at the bar on Merivale Rd has live music until 2am — way past noise limits."
+  },
+  {
+    "id": "SR-100284",
+    "received_at": "2026-05-04T16:24:00.000Z",
+    "ward": "Barrhaven East",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Multiple potholes on the Barrhaven East stretch of Innes Rd. The whole road needs repaving honestly."
+  },
+  {
+    "id": "SR-100296",
+    "received_at": "2026-05-04T21:48:00.000Z",
+    "ward": "Orleans East-Cumberland",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Just trying to find out what time the city hall is open this week."
+  },
+  {
+    "id": "SR-100291",
+    "received_at": "2026-05-04T22:51:00.000Z",
+    "ward": "Gloucester-Southgate",
+    "channel": "email",
+    "reported_category": "",
+    "text": "Honestly, just venting at this point — Off-leash dog at the playground on Preston St chased my kids. Owner refuses to leash it."
+  },
+  {
+    "id": "SR-100285",
+    "received_at": "2026-05-05T15:49:00.000Z",
+    "ward": "River",
+    "channel": "web",
+    "reported_category": "",
+    "text": "Multiple potholes on the River stretch of Baseline Rd. The whole road needs repaving honestly."
+  },
+  {
+    "id": "SR-100292",
+    "received_at": "2026-05-05T16:21:00.000Z",
+    "ward": "Stittsville",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Splash pad at the Stittsville park isn't working. Water just trickles."
+  },
+  {
+    "id": "SR-100287",
+    "received_at": "2026-05-06T11:38:00.000Z",
+    "ward": "Orleans East-Cumberland",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "Quick note — Pedestrian crossing signal at Merivale Rd is stuck on red — never changes for walkers."
+  },
+  {
+    "id": "SR-100283",
+    "received_at": "2026-05-06T23:46:00.000Z",
+    "ward": "Somerset",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Contamination tag on my blue bin but I don't know what was wrong. Can someone explain the rules?"
+  },
+  {
+    "id": "SR-100286",
+    "received_at": "2026-05-07T18:23:00.000Z",
+    "ward": "Somerset",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "Sidewalk on Innes Rd in Somerset hasn't been cleared since the storm. Seniors can't get to the bus stop."
+  },
+  {
+    "id": "SR-100295",
+    "received_at": "2026-05-08T22:32:00.000Z",
+    "ward": "Stittsville",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Please help, Bus shelter on Riverside Dr is full of garbage, hasn't been cleaned in weeks."
+  },
+  {
+    "id": "SR-100294",
+    "received_at": "2026-05-09T13:34:00.000Z",
+    "ward": "Bay",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Graffiti tagging on the bus shelter at Carling Ave. Needs to be cleaned up."
+  },
+  {
+    "id": "SR-100282",
+    "received_at": "2026-05-09T15:01:00.000Z",
+    "ward": "Orleans East-Cumberland",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Garbage was not picked up today on Russell Rd in Orleans East-Cumberland. Bins were out by 6am as usual. This is the second week in a row."
+  },
+  {
+    "id": "SR-100289",
+    "received_at": "2026-05-09T21:51:00.000Z",
+    "ward": "Stittsville",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Leaf blower at 6am on Innes Rd. Every single morning this week."
+  },
+  {
+    "id": "SR-100297",
+    "received_at": "2026-05-10T11:44:00.000Z",
+    "ward": "Somerset",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Please help, My green bin has been sitting at the curb since Tuesday. Crew skipped our whole block on Iris St."
+  },
+  {
+    "id": "SR-100299",
+    "received_at": "2026-05-10T17:23:00.000Z",
+    "ward": "River",
+    "channel": "web",
+    "reported_category": "",
+    "text": "Massive pothole on Heron Rd just east of the intersection. Hit it this morning and dented my rim. Please fix urgently."
+  },
+  {
+    "id": "SR-100298",
+    "received_at": "2026-05-10T21:31:00.000Z",
+    "ward": "Stittsville",
+    "channel": "web",
+    "reported_category": "",
+    "text": "Contamination tag on my blue bin but I don't know what was wrong. Can someone explain the rules?"
+  },
+  {
+    "id": "SR-100316",
+    "received_at": "2026-05-11T12:12:00.000Z",
+    "ward": "Somerset",
+    "channel": "email",
+    "reported_category": "",
+    "text": "Please help, Park bench tagged with offensive language on Innes Rd, kids walk by every day."
+  },
+  {
+    "id": "SR-100305",
+    "received_at": "2026-05-11T12:36:00.000Z",
+    "ward": "Gloucester-Southgate",
+    "channel": "web",
+    "reported_category": "",
+    "text": "Dog barking non-stop in backyard on Russell Rd for 3+ hours every day. Owner does nothing."
+  },
+  {
+    "id": "SR-100303",
+    "received_at": "2026-05-11T12:40:00.000Z",
+    "ward": "Rideau-Vanier",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "I am extremely frustrated. Loud party next door on Riverside Dr in Rideau-Vanier. Bass thumping, can't sleep, it's past 1am."
+  },
+  {
+    "id": "SR-100304",
+    "received_at": "2026-05-11T14:09:00.000Z",
+    "ward": "Knoxdale-Merivale",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "Honestly, just venting at this point — Outdoor patio at the bar on Iris St has live music until 2am — way past noise limits."
+  },
+  {
+    "id": "SR-100309",
+    "received_at": "2026-05-11T16:03:00.000Z",
+    "ward": "Gloucester-Southgate",
+    "channel": "web",
+    "reported_category": "",
+    "text": "Quick note — Outdoor patio at the bar on Wellington St W has live music until 2am — way past noise limits."
+  },
+  {
+    "id": "SR-100318",
+    "received_at": "2026-05-11T19:57:00.000Z",
+    "ward": "Barrhaven East",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "This is unacceptable. Need information about the building permit process for a backyard shed in Barrhaven East."
+  },
+  {
+    "id": "SR-100302",
+    "received_at": "2026-05-12T00:37:00.000Z",
+    "ward": "Orleans East-Cumberland",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "I am extremely frustrated. Streetlight at Iris St and the corner has been out for over a week. Very dark, feels unsafe."
+  },
+  {
+    "id": "SR-100317",
+    "received_at": "2026-05-12T17:17:00.000Z",
+    "ward": "Rideau-Vanier",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Quick note — Bus shelter on Walkley Rd is full of garbage, hasn't been cleaned in weeks."
+  },
+  {
+    "id": "SR-100300",
+    "received_at": "2026-05-12T22:24:00.000Z",
+    "ward": "Barrhaven East",
+    "channel": "email",
+    "reported_category": "",
+    "text": "Please help, There's a sinkhole forming on Carling Ave in Barrhaven East. Getting bigger every day, going to swallow a car soon."
+  },
+  {
+    "id": "SR-100315",
+    "received_at": "2026-05-13T00:30:00.000Z",
+    "ward": "Stittsville",
+    "channel": "mobile-app",
+    "reported_category": "",
+    "text": "Quick note — Storm drain blocked on Somerset St W, road floods every rain."
+  },
+  {
+    "id": "SR-100311",
+    "received_at": "2026-05-13T14:30:00.000Z",
+    "ward": "Barrhaven East",
+    "channel": "web",
+    "reported_category": "",
+    "text": "This is unacceptable. Outdoor patio at the bar on Bronson Ave has live music until 2am — way past noise limits."
+  },
+  {
+    "id": "SR-100310",
+    "received_at": "2026-05-14T00:23:00.000Z",
+    "ward": "Barrhaven East",
+    "channel": "web",
+    "reported_category": "",
+    "text": "Dog barking non-stop in backyard on Booth St for 3+ hours every day. Owner does nothing."
+  },
+  {
+    "id": "SR-100313",
+    "received_at": "2026-05-14T23:15:00.000Z",
+    "ward": "Kitchissippi",
+    "channel": "web",
+    "reported_category": "",
+    "text": "Please help, Skunk family living under my porch on Wellington St W — who do I call about this?"
+  },
+  {
+    "id": "SR-100308",
+    "received_at": "2026-05-15T12:06:00.000Z",
+    "ward": "Rideau-Vanier",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Honestly, just venting at this point — Leaf blower at 6am on Wellington St W. Every single morning this week."
+  },
+  {
+    "id": "SR-100314",
+    "received_at": "2026-05-15T13:49:00.000Z",
+    "ward": "Rideau-Vanier",
+    "channel": "web",
+    "reported_category": "",
+    "text": "Quick note — Splash pad at the Rideau-Vanier park isn't working. Water just trickles."
+  },
+  {
+    "id": "SR-100301",
+    "received_at": "2026-05-15T15:28:00.000Z",
+    "ward": "Orleans East-Cumberland",
+    "channel": "email",
+    "reported_category": "",
+    "text": "Quick note — No salt put down on Somerset St W hill — completely sheet of ice this morning."
+  },
+  {
+    "id": "SR-100306",
+    "received_at": "2026-05-15T16:07:00.000Z",
+    "ward": "Bay",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Leaf blower at 6am on Baseline Rd. Every single morning this week."
+  },
+  {
+    "id": "SR-100312",
+    "received_at": "2026-05-15T22:22:00.000Z",
+    "ward": "Kanata North",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Car has been parked on Heron Rd for 4+ days, blocking my driveway access."
+  },
+  {
+    "id": "SR-100307",
+    "received_at": "2026-05-16T11:14:00.000Z",
+    "ward": "Capital",
+    "channel": "phone",
+    "reported_category": "",
+    "text": "Outdoor patio at the bar on Merivale Rd has live music until 2am — way past noise limits."
+  }
+]

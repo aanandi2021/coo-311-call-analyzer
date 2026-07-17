@@ -1,0 +1,14 @@
+{
+  "name": "coo-311",
+  "version": "0.1.0",
+  "description": "City of Ottawa 311 — call transcript analyzer (categorize, sentiment, topics, trends, agent review, chat)",
+  "private": true,
+  "scripts": {
+    "start": "node workbench/serve.js",
+    "workbench": "node workbench/serve.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "xlsx": "^0.18.5"
+  }
+}

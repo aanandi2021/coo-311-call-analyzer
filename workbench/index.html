@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CoO 311 Call Analyzer</title>
+  <script>
+    (() => {
+      const param = new URLSearchParams(window.location.search).get("clawpilotTheme");
+      const theme = param || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", theme);
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar__left">
+    <h1>CoO <span class="num">311</span> Call Analyzer</h1>
+    <span class="subtitle">Categorize · Sentiment · Topics · Trends · Agent Review · Investigations · Ask</span>
+  </div>
+  <div class="topbar__meta" id="topbar-meta">loading…</div>
+</header>
+
+<nav class="tabs">
+  <button class="tab active" data-tab="overview">Overview</button>
+  <button class="tab" data-tab="review">Review Queue <span class="new-badge">new</span></button>
+  <button class="tab" data-tab="calls">Calls</button>
+  <button class="tab" data-tab="categories">Categories</button>
+  <button class="tab" data-tab="themes">Themes</button>
+  <button class="tab" data-tab="sentiment">Sentiment</button>
+  <button class="tab" data-tab="trends">Trends <span class="new-badge">multi-day</span></button>
+  <button class="tab" data-tab="anomalies">Anomalies</button>
+  <button class="tab" data-tab="agents">Agents</button>
+  <button class="tab" data-tab="dataquality">Data Quality <span class="new-badge">new</span></button>
+  <button class="tab" data-tab="ask">Ask</button>
+</nav>
+
+<main>
+  <section class="panel active" id="panel-overview">
+    <div class="loading">Loading dataset…</div>
+  </section>
+
+  <section class="panel" id="panel-calls">
+    <div class="filters">
+      <input type="search" id="filter-search" placeholder="Search transcript…">
+      <select id="filter-category"><option value="">All categories</option></select>
+      <select id="filter-sentiment">
+        <option value="">All sentiment</option>
+        <option value="frustrated">Frustrated</option>
+        <option value="neutral">Neutral</option>
+        <option value="positive">Positive</option>
+      </select>
+      <label class="checkbox-label"><input type="checkbox" id="filter-escalation"> Escalation only</label>
+      <select id="filter-agent"><option value="">All agents</option></select>
+      <button id="btn-apply-filter" class="btn">Apply</button>
+      <button id="btn-clear-filter" class="btn btn--ghost">Clear</button>
+    </div>
+    <div id="calls-summary" class="muted"></div>
+    <div id="calls-list"></div>
+    <div id="calls-pager" class="pager"></div>
+  </section>
+
+  <section class="panel" id="panel-categories"></section>
+  <section class="panel" id="panel-themes"></section>
+  <section class="panel" id="panel-sentiment"></section>
+  <section class="panel" id="panel-trends"></section>
+  <section class="panel" id="panel-anomalies"></section>
+  <section class="panel" id="panel-agents"></section>
+  <section class="panel" id="panel-review"></section>
+  <section class="panel" id="panel-dataquality"></section>
+
+  <section class="panel" id="panel-ask">
+    <div class="ask-shell">
+      <p class="muted">Ask a natural-language question about the loaded transcripts. (Requires <code>GITHUB_TOKEN</code> in <code>.env</code>.)</p>
+      <div class="ask-examples">
+        <strong>Examples:</strong>
+        <button class="example-q">What were the most common complaints today?</button>
+        <button class="example-q">Which agent handled the most frustrated callers?</button>
+        <button class="example-q">Summarize the calls about water issues.</button>
+        <button class="example-q">Were there any escalations? Why?</button>
+      </div>
+      <form id="ask-form">
+        <textarea id="ask-input" rows="3" placeholder="Type your question…"></textarea>
+        <button class="btn btn--primary" type="submit">Ask</button>
+      </form>
+      <div id="ask-history" class="ask-history"></div>
+    </div>
+  </section>
+</main>
+
+<!-- Call detail modal -->
+<div id="call-modal" class="modal" hidden>
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__panel">
+    <button class="modal__close" data-close>×</button>
+    <div id="call-modal-body"></div>
+  </div>
+</div>
+
+<script src="workbench.js"></script>
+</body>
+</html>

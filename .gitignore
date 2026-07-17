@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Secrets
+.env
+
+# Real 311 call logs — NEVER commit (bring-your-own-data; see README)
+*.xlsx
+*.xls
+*.csv
+data/*.xlsx
+data/*.xls
+data/*.csv
+
+# Runtime output / logs
+output/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# Internal working doc — names individual staff; kept out of the public repo
+REQUIREMENTS.md

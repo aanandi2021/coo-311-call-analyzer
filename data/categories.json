@@ -1,0 +1,14 @@
+[
+  { "id": "garbage",      "name": "Garbage & Recycling",        "definition": "Missed collection, contamination, bulky-item pickup, green-bin issues, recycling questions." },
+  { "id": "pothole",      "name": "Pothole / Road Surface",     "definition": "Potholes, road damage, cracked pavement, shoulder erosion, manhole issues." },
+  { "id": "snow",         "name": "Snow & Ice Removal",         "definition": "Snow plowing, sidewalk clearing, windrow complaints, icy patches, salting." },
+  { "id": "streetlight",  "name": "Streetlight / Traffic Signal","definition": "Burned-out streetlights, dim lights, malfunctioning traffic signals, pedestrian-signal issues." },
+  { "id": "bylaw-noise",  "name": "By-law: Noise",              "definition": "Loud music, construction noise outside hours, barking dogs, parties, amplified sound." },
+  { "id": "bylaw-parking","name": "By-law: Parking",            "definition": "Illegally parked vehicles, blocked driveways, snow-route violations, abandoned vehicles." },
+  { "id": "bylaw-animal", "name": "By-law: Animal Control",     "definition": "Dogs off-leash, dangerous animals, wildlife concerns, dead-animal pickup." },
+  { "id": "park",         "name": "Parks & Trees",              "definition": "Park maintenance, broken playground equipment, tree trimming, fallen branches, hazardous trees." },
+  { "id": "water",        "name": "Water / Sewer",              "definition": "Water main breaks, sewer backups, low pressure, hydrant leaks, drainage issues." },
+  { "id": "graffiti",     "name": "Graffiti / Vandalism",       "definition": "Graffiti on public property, damaged bus shelters, broken park benches, vandalism reports." },
+  { "id": "transit",      "name": "Transit (OC Transpo)",       "definition": "Bus stop issues, missed buses, shelter complaints, accessibility concerns at stops." },
+  { "id": "other",        "name": "Other / General Inquiry",    "definition": "Anything that doesn't fit the other categories or is a general information request." }
+]
